@@ -13,8 +13,8 @@
 | Test Case ID | Test Scenario | Actual Result | Status |
 |---|---|---|---|
 | TC_SC_001 | Add Product to Cart | Product was successfully added to the shopping cart and displayed in the cart. | Pass |
-| TC_SC_002 | Update Product Quantity | Not executed yet. | Not Executed |
-| TC_SC_003 | Remove Product from Cart | Not executed yet. | Not Executed |
+| TC_SC_002 | Update Product Quantity | The product quantity was successfully increased from 1 to 2 in the shopping cart.| PASS |
+| TC_SC_003 | Remove Product from Cart | The product was successfully removed from the shopping cart. | PASS |
 
 ## Execution Summary
 
