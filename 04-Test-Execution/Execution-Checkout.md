@@ -27,7 +27,7 @@
 ## Notes
 
 - Checkout testing was limited to page navigation and form validation.
-- No real payment information was entered.
+- Not real payment information was entered.
 - No purchase was completed.
 - TC_CO_003 requires further investigation because no clear validation message was displayed.
 - TC_CO_004 could not be fully verified.
