@@ -42,7 +42,7 @@ The project covers the following application modules:
 
 | Total Test Cases | Passed | Failed | Blocked | Not Executed |
 |---:|---:|---:|---:|---:|
-| 25 | 21 | 1 | 1 | 2 |
+| 25 | 24 | 0 | 1 | 0 |
 
 ## Repository Structure
 
