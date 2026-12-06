@@ -1,4 +1,3 @@
----
 
 ## Featured Products Test Cases
 
@@ -20,9 +19,9 @@
 - The Featured Products section is displayed.
 - Featured products are visible to the user.
 
-**Actual Result:** Not executed
+**Actual Result:** The Featured Products section was displayed successfully, and products were visible under it.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -43,9 +42,9 @@
 - Product images and names are displayed clearly.
 - Prices are displayed where applicable.
 
-**Actual Result:** Not executed
+**Actual Result:** Product images, names, and prices were clearly displayed.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -68,9 +67,9 @@
 - The By Category section is displayed.
 - Available product categories are visible.
 
-**Actual Result:** Not executed
+**Actual Result:** The By Category section was displayed successfully, and product categories were clearly visible.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -91,9 +90,9 @@
 - The selected category page opens successfully.
 - The page displays products belonging to the selected category.
 
-**Actual Result:** Not executed
+**Actual Result:** The selected T-shirts category page opened successfully.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -114,6 +113,6 @@
 - Products displayed belong to the selected category.
 - Products from unrelated categories are not displayed.
 
-**Actual Result:** Not executed
+**Actual Result:** All displayed products belonged to the selected T-shirts category.
 
-**Status:** Not Executed
+**Status:** PASS
