@@ -24,7 +24,7 @@ The purpose is to define the main functionalities that will be tested before cre
 | TS_FP_002 | Verify that featured product details are displayed. | Product images, names, and prices should be visible. |
 | TS_CAT_001 | Verify that the By Category section is displayed. | The By Category section and available categories should be visible. |
 | TS_CAT_002 | Verify that selecting a category opens its corresponding page. | The selected category page should open successfully. |
-| TS_CAT_003 | Verify that displayed products belong to the selected category. | All displayed products should belong to the selected category.t images should load correctly. |
+| TS_CAT_003 | Verify that displayed products belong to the selected category. | All displayed products should belong to the selected category. |
 
 ## 3. Product Details
 
@@ -59,7 +59,7 @@ The purpose is to define the main functionalities that will be tested before cre
 |---|---|---|
 | TS_CO_001 | Verify that the checkout page opens successfully. | The checkout page should open successfully. |
 | TS_CO_002 | Verify that Contact and Shipping Address fields are displayed. | All available Contact and Shipping Address fields should be displayed clearly. |
-| TS_CO_003 | Verify that required checkout fields are validated. | The application should prevent continuing when required fields are empty and provide appropriate validation feedback. |
+| TS_CO_003 | Verify that required checkout fields are validated. | The application should prevent continuing when required fields are empty and visually highlight the missing required fields. |
 | TS_CO_004 | Verify that optional checkout fields can be left empty. | Optional fields should not be required to proceed with checkout. |
 
 ##  Notes
