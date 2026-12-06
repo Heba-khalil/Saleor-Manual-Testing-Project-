@@ -67,9 +67,3 @@
 | Actual Result | The selected navigation link opened its corresponding page successfully. |
 | Status | PASS |
 
-## 3. Execution Notes
-
-- All test cases must be executed against the actual application.
-- Actual results must describe the observed behavior.
-- Test status must be updated to Pass, Fail, Blocked, or Not Executed based on execution.
-- Screenshots should be attached as evidence when appropriate.
