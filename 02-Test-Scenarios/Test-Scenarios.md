@@ -15,15 +15,16 @@ The purpose is to define the main functionalities that will be tested before cre
 | TS_HN_003 | Verify that the navigation menu is displayed. | The navigation menu should be visible. |
 | TS_HN_004 | Verify that navigation menu links work correctly. | Each available menu link should navigate to the correct page. |
 
+
 ## 2. Product Listing
 
 | Scenario ID | Test Scenario | Expected Result |
 |---|---|---|
-| TS_PL_001 | Verify that the product listing page loads successfully. | The product listing page should load without errors. |
-| TS_PL_002 | Verify that available products are displayed. | Available products should be displayed. |
-| TS_PL_003 | Verify that each product displays its name. | Product names should be visible. |
-| TS_PL_004 | Verify that each product displays its price. | Product prices should be visible and correctly formatted. |
-| TS_PL_005 | Verify that product images are displayed. | Product images should load correctly. |
+| TS_FP_001 | Verify that the Featured Products section is displayed. | The Featured Products section should be visible. |
+| TS_FP_002 | Verify that featured product details are displayed. | Product images, names, and prices should be visible. |
+| TS_CAT_001 | Verify that the By Category section is displayed. | The By Category section and available categories should be visible. |
+| TS_CAT_002 | Verify that selecting a category opens its corresponding page. | The selected category page should open successfully. |
+| TS_CAT_003 | Verify that displayed products belong to the selected category. | All displayed products should belong to the selected category.t images should load correctly. |
 
 ## 3. Product Details
 
