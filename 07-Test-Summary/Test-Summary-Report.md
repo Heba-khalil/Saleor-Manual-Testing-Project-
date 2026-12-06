@@ -1,72 +1,69 @@
-
 # Test Summary Report
 
 ## 1. Project Information
 
-| Field | Details |
-|---|---|
-| Project Name | Saleor Manual Testing Project |
-| Application | Saleor Storefront |
-| Testing Type | Manual Testing |
-| Tested Feature | Shopping Cart |
-| Test Environment | [Saleor Storefront](https://storefront.saleor.io/) |
-| Report Date | 06 December 2026 |
-
----
+- **Project:** Saleor Manual Testing Project
+- **Application:** Saleor Storefront
+- **Testing Type:** Manual Testing
+- **Environment:** https://storefront.saleor.io/
+- **Execution Date:** 06 December 2026
+- **Project Status:** In Progress
 
 ## 2. Testing Scope
 
-The current testing scope focuses on the Shopping Cart functionality.
+The testing covered the following modules:
 
-The following features are included:
-
-- Adding products to the shopping cart.
-- Updating product quantities.
-- Removing products from the shopping cart.
-
----
+- Homepage & Navigation
+- Product Listing
+- Product Details
+- Shopping Cart
+- Search
+- Checkout
 
 ## 3. Test Execution Summary
 
-| Execution Status | Number of Test Cases |
-|---|---:|
-| Passed | 1 |
-| Failed | 0 |
-| Blocked | 0 |
-| Not Executed | 2 |
-| **Total** | **3** |
+| Module | Total | Passed | Failed | Blocked | Not Executed |
+|---|---:|---:|---:|---:|---:|
+| Homepage & Navigation | 4 | 4 | 0 | 0 | 0 |
+| Product Listing | 5 | 5 | 0 | 0 | 0 |
+| Product Details | 5 | 5 | 0 | 0 | 0 |
+| Shopping Cart | 3 | 1 | 0 | 0 | 2 |
+| Search | 4 | 4 | 0 | 0 | 0 |
+| Checkout | 4 | 2 | 1 | 1 | 0 |
+| **Total** | **25** | **21** | **1** | **1** | **2** |
 
----
+## 4. Test Execution Status
 
-## 4. Testing Results
-
-- TC_SC_001: Passed.
-- TC_SC_002: Not Executed.
-- TC_SC_003: Not Executed.
-
----
+- **Passed:** 21 test cases
+- **Failed:** 1 test case
+- **Blocked:** 1 test case
+- **Not Executed:** 2 test cases
 
 ## 5. Defect Summary
 
-No confirmed defects have been reported at this stage.
+One test case failed during Checkout validation testing.
 
----
+- **Related Test Case:** TC_CO_003
+- **Module:** Checkout
+- **Observation:** The application returned to the Email Address field when attempting to continue with all required fields empty. No validation message was displayed.
+- **Status:** Requires further investigation.
 
-## 6. Testing Conclusion
+No confirmed application defects have been documented in the Bug Reports file yet.
 
-Shopping Cart testing is currently in progress.
+## 6. Limitations
 
-One test case has been executed successfully, while two test cases are still pending execution.
+- Checkout testing was limited to page navigation and form validation.
+- No real payment information was entered.
+- No purchase was completed.
+- Optional fields validation could not be fully verified.
+- Two Shopping Cart test cases remain not executed.
 
-The testing activity will continue until all planned test cases have been executed and their results documented.
+## 7. Conclusion
 
----
+A total of 25 test cases were documented across six application modules.
 
-## 7. Next Steps
+21 test cases passed, one failed, one was blocked, and two were not executed.
 
-- Execute the remaining Shopping Cart test cases.
-- Record actual results.
-- Capture screenshots as test evidence.
-- Report any confirmed defects.
-- Update the Requirements Traceability Matrix.
-- Prepare the final test execution summary.
+The testing identified a Checkout validation observation that requires further investigation. Additional execution is also needed for the remaining Shopping Cart test cases.
+
+The project remains
