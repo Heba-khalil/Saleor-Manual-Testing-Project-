@@ -22,7 +22,7 @@
 | Test Steps | 1. Open a web browser. <br> 2. Enter https://storefront.saleor.io/ in the address bar. <br> 3. Press Enter. <br> 4. Observe the homepage. |
 | Test Data | https://storefront.saleor.io/ |
 | Expected Result | The homepage should load successfully without unexpected errors. |
-| Actual Result | Not executed |
+| Actual Result | The homepage loaded successfully after refreshing the page. |
 | Status | PASS |
 
 ### TC_HN_002 – Verify Store Logo Is Displayed
@@ -36,7 +36,7 @@
 | Test Steps | 1. Open the homepage. <br> 2. Locate the store logo. <br> 3. Check whether the logo is visible. |
 | Test Data | N/A |
 | Expected Result | The store logo should be displayed clearly on the homepage. |
-| Actual Result | Not executed |
+| Actual Result |The website logo was displayed clearly on the homepage. |
 | Status | PASS |
 
 ### TC_HN_003 – Verify Navigation Menu Is Displayed
@@ -50,7 +50,7 @@
 | Test Steps | 1. Open the homepage. <br> 2. Locate the navigation menu. <br> 3. Check whether the available menu items are visible. |
 | Test Data | N/A |
 | Expected Result | The navigation menu should be displayed with its available items. |
-| Actual Result | Not executed |
+| Actual Result | The navigation menu was displayed clearly on the homepage. |
 | Status | PASS |
 
 ### TC_HN_004 – Verify Navigation Menu Links
@@ -64,7 +64,7 @@
 | Test Steps | 1. Open the homepage. <br> 2. Click an available navigation menu link. <br> 3. Observe the destination page. <br> 4. Verify that the destination matches the selected link. |
 | Test Data | Available navigation menu links |
 | Expected Result | Each available navigation link should navigate to its corresponding page. |
-| Actual Result | Not executed |
+| Actual Result | The selected navigation link opened its corresponding page successfully. |
 | Status | PASS |
 
 ## 3. Execution Notes
