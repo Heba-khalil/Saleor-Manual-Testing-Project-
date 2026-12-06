@@ -30,10 +30,11 @@ The purpose is to define the main functionalities that will be tested before cre
 
 | Scenario ID | Test Scenario | Expected Result |
 |---|---|---|
-| TS_PD_001 | Verify that clicking a product opens its details page. | The selected product details page should open. |
-| TS_PD_002 | Verify that product information is displayed. | Product information should be visible. |
-| TS_PD_003 | Verify that product images are displayed on the details page. | Product images should load correctly. |
-| TS_PD_004 | Verify that available product variants can be selected. | The user should be able to select an available variant. |
+| TS_PD_001 | Verify that the product details page opens successfully. | The selected product details page should open successfully. |
+| TS_PD_002 | Verify that the product image is displayed on the details page. | The product image should be displayed clearly. |
+| TS_PD_003 | Verify that the product name and description are displayed when available. | The product name and available description should be visible. |
+| TS_PD_004 | Verify that the product price is displayed. | The product price should be visible and correctly formatted. |
+| TS_PD_005 | Verify that available product variants can be selected. | The user should be able to select an available product variant. |
 
 ## 4. Shopping Cart
 
@@ -56,10 +57,10 @@ The purpose is to define the main functionalities that will be tested before cre
 
 | Scenario ID | Test Scenario | Expected Result |
 |---|---|---|
-| TS_CO_001 | Verify that the user can proceed from the cart to checkout. | The checkout process should open if available. |
-| TS_CO_002 | Verify that required checkout fields are validated. | Required fields should display appropriate validation messages. |
-| TS_CO_003 | Verify that invalid input is handled correctly during checkout. | Invalid input should be rejected with appropriate feedback. |
-| TS_CO_004 | Verify that the order summary displays the correct information. | The order summary should reflect the selected products and quantities. |
+| TS_CO_001 | Verify that the checkout page opens successfully. | The checkout page should open successfully. |
+| TS_CO_002 | Verify that Contact and Shipping Address fields are displayed. | All available Contact and Shipping Address fields should be displayed clearly. |
+| TS_CO_003 | Verify that required checkout fields are validated. | The application should prevent continuing when required fields are empty and provide appropriate validation feedback. |
+| TS_CO_004 | Verify that optional checkout fields can be left empty. | Optional fields should not be required to proceed with checkout. |
 
 ##  Notes
 
