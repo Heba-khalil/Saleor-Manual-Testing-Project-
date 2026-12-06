@@ -10,6 +10,7 @@ TC_SC_001 – Add Product to Shopping Cart
 | Field : Details |
 
 | Test Case ID : TC_SC_001 |
+
 | Test Case Title : Verify that a user can add a product to the shopping cart |
 | Preconditions : 1. Saleor storefront is accessible. 2. At least one product is available. |
 | Test Steps : 1. Open the Saleor storefront. 2. Select an available product. 3. Open its product details page. 4. Click the Add to Cart button. 5. Open the shopping cart. |
