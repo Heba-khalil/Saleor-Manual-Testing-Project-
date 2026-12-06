@@ -18,9 +18,9 @@
 - The selected product details page opens successfully.
 - The correct product information is displayed.
 
-**Actual Result:** Not executed
+**Actual Result:** The selected product details page opened successfully.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -39,9 +39,9 @@
 - The product image is displayed clearly.
 - The image is not broken or missing.
 
-**Actual Result:** Not executed
+**Actual Result:** The product image was displayed clearly on the product details page.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -61,9 +61,9 @@
 - The product name is displayed clearly.
 - The product description is displayed when available.
 
-**Actual Result:** Not executed
+**Actual Result:** The product name was displayed, but no product description was available.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -81,9 +81,9 @@
 **Expected Result:**
 - The product price is displayed clearly.
 
-**Actual Result:** Not executed
+**Actual Result:** The product price was clearly displayed on the product details page.
 
-**Status:** Not Executed
+**Status:** PASS
 
 ---
 
@@ -105,6 +105,6 @@
 - The user can select an available variant.
 - The selected variant is visually identifiable.
 
-**Actual Result:** Not executed
+**Actual Result:** Available product variants were displayed and could be selected successfully.
 
-**Status:** Not Executed
+**Status:** PASS
