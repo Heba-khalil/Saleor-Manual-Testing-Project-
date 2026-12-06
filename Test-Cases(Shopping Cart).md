@@ -8,6 +8,7 @@ Project Information
 TC_SC_001 – Add Product to Shopping Cart
 
 | Field : Details |
+
 | Test Case ID : TC_SC_001 |
 | Test Case Title : Verify that a user can add a product to the shopping cart |
 | Preconditions : 1. Saleor storefront is accessible. 2. At least one product is available. |
@@ -20,6 +21,7 @@ TC_SC_001 – Add Product to Shopping Cart
  TC_SC_002 – Update Product Quantity
 
 | Field : Details |
+
 | Test Case ID : TC_SC_002 |
 | Test Case Title : Verify that a user can update the quantity of a product in the cart |
 | Preconditions : 1. Saleor storefront is accessible. 2. A product has already been added to the cart. |
@@ -32,6 +34,7 @@ TC_SC_001 – Add Product to Shopping Cart
  TC_SC_003 – Remove Product from Shopping Cart
 
 | Field : Details |
+
 | Test Case ID : TC_SC_003 |
 | Test Case Title : Verify that a user can remove a product from the shopping cart |
 | Preconditions : 1. Saleor storefront is accessible. 2. A product has already been added to the cart. |
