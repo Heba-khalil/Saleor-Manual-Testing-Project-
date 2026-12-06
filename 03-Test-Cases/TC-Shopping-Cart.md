@@ -19,7 +19,7 @@
 | Test Steps | 1. Open the storefront. 2. Select an available product. 3. Open the product details page. 4. Click Add to Cart. 5. Open the shopping cart. |
 | Test Data | An available product |
 | Expected Result | The selected product should be added to the shopping cart and displayed correctly. |
-| Actual Result | PASS |
+| Actual Result | The product was successfully added to the shopping cart and displayed in the cart. |
 | Status | PASS |
 
 ---
@@ -34,7 +34,7 @@
 | Test Steps | 1. Open the shopping cart. 2. Locate the added product. 3. Change the quantity to 2 using the available control. 4. Observe the quantity and cart total. |
 | Test Data | Product quantity: 2 |
 | Expected Result | The product quantity should be updated successfully, and the cart total should be recalculated correctly. |
-| Actual Result | PASS |
+| Actual Result |  The product quantity was successfully increased from 1 to 2 in the shopping cart. |
 | Status | PASS |
 
 ---
@@ -49,7 +49,7 @@
 | Test Steps | 1. Open the shopping cart. 2. Locate the added product. 3. Click the available Remove control. 4. Observe the cart contents. |
 | Test Data | An existing cart product |
 | Expected Result | The selected product should be removed from the shopping cart. |
-| Actual Result | PASS |
+| Actual Result | The product was successfully removed from the shopping cart. |
 | Status | PASS |
 
 ---
