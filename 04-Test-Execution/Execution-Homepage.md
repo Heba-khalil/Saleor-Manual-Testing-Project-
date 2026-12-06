@@ -16,10 +16,10 @@
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 4 |
-| Passed | 3 |
+| Passed | 4 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Executed | 1 |
+| Not Executed | 0 |
 
 ## 3. Test Execution Details
 
