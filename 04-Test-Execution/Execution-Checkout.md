@@ -21,7 +21,7 @@
 |---|---|---|---|
 | TC_CO_001 | Verify Checkout Page Opens Successfully | The Checkout page opened successfully and displayed the Contact and Shipping Address sections. | PASS |
 | TC_CO_002 | Verify Contact and Shipping Address Fields Are Displayed | All Contact and Shipping Address fields were displayed clearly on the Checkout page. | PASS |
-| TC_CO_003 | Verify Required Fields Validation | The application returned to the Email Address field when attempting to continue with all required fields left empty. No validation message was displayed. | FAIL |
+| TC_CO_003 | Verify Required Fields Validation | The application prevented continuing and highlighted the required fields with red borders after clicking Continue while leaving them empty.| PASS |
 | TC_CO_004 | Verify Optional Fields Can Be Left Empty | Optional fields were displayed without red borders. Full validation could not be verified because the required Email Address field was left empty. | BLOCKED |
 
 ## Notes
