@@ -1,0 +1,110 @@
+# Product Details Test Cases
+
+## TC_PD_001 – Verify Product Details Page Opens Successfully
+
+**Preconditions:**
+- The Saleor Storefront is accessible.
+- The product listing page is displayed.
+- At least one product is available.
+
+**Test Steps:**
+1. Open the product listing page.
+2. Select any available product.
+3. Wait for the product details page to load.
+
+**Test Data:** Any available product.
+
+**Expected Result:**
+- The selected product details page opens successfully.
+- The correct product information is displayed.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+## TC_PD_002 – Verify Product Image Is Displayed
+
+**Preconditions:**
+- The product details page is open.
+
+**Test Steps:**
+1. Open any product details page.
+2. Observe the product image.
+
+**Test Data:** Any available product.
+
+**Expected Result:**
+- The product image is displayed clearly.
+- The image is not broken or missing.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+## TC_PD_003 – Verify Product Name and Description Are Displayed
+
+**Preconditions:**
+- The product details page is open.
+
+**Test Steps:**
+1. Observe the product name.
+2. Check whether a product description is available.
+3. Verify that the displayed information is readable.
+
+**Test Data:** Any available product.
+
+**Expected Result:**
+- The product name is displayed clearly.
+- The product description is displayed when available.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+## TC_PD_004 – Verify Product Price Is Displayed
+
+**Preconditions:**
+- The product details page is open.
+
+**Test Steps:**
+1. Observe the displayed product price.
+2. Check that the price is readable.
+
+**Test Data:** Any available product.
+
+**Expected Result:**
+- The product price is displayed clearly.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+## TC_PD_005 – Verify Product Variants Can Be Selected
+
+**Preconditions:**
+- The product details page is open.
+- The selected product has available variants.
+
+**Test Steps:**
+1. Observe the available product options or variants.
+2. Select one available variant.
+3. Observe the selected option.
+
+**Test Data:** Any available product variant.
+
+**Expected Result:**
+- Available variants are displayed.
+- The user can select an available variant.
+- The selected variant is visually identifiable.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
