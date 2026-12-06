@@ -29,26 +29,27 @@ The testing covered the following modules:
 | Product Details | 5 | 5 | 0 | 0 | 0 |
 | Shopping Cart | 3 | 3 | 0 | 0 | 0 |
 | Search | 4 | 4 | 0 | 0 | 0 |
-| Checkout | 4 | 2 | 1 | 1 | 0 |
-| **Total** | **25** | **23** | **1** | **1** | **0** |
+| Checkout | 4 | 3 | 0 | 1 | 0 |
+| **Total** | **25** | **24** | **0** | **1** | **0** |
 
 ## 4. Test Execution Status
 
-- **Passed:** 23 test cases
-- **Failed:** 1 test case
+- **Passed:** 24 test cases
+- **Failed:** 0 test cases
 - **Blocked:** 1 test case
 - **Not Executed:** 0 test cases
 
 ## 5. Defect Summary
 
-One test case failed during Checkout validation testing.
+No confirmed application defects have been documented in the Bug Reports file.
 
-- **Related Test Case:** TC_CO_003
+The required fields validation test (TC_CO_003) passed because the application highlighted empty required fields with red borders and prevented continuing.
+
+One test case remains blocked:
+
+- **Related Test Case:** TC_CO_004
 - **Module:** Checkout
-- **Observation:** The application returned to the Email Address field when attempting to continue with all required fields empty. No validation message was displayed.
-- **Status:** Requires further investigation.
-
-No confirmed application defects have been documented in the Bug Reports file yet.
+- **Reason:** Optional fields validation could not be fully verified because the required fields were left empty.
 
 ## 6. Limitations
 
@@ -56,4 +57,13 @@ No confirmed application defects have been documented in the Bug Reports file ye
 - No real payment information was entered.
 - No purchase was completed.
 - Optional fields validation could not be fully verified.
-- The Checkout validation observation requires
+
+## 7. Conclusion
+
+A total of 25 test cases were documented across six modules.
+
+24 test cases passed successfully, while one test case remained blocked.
+
+No confirmed application defects were identified during the executed tests.
+
+The project is still in progress.
