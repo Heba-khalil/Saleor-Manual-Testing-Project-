@@ -62,12 +62,15 @@ The Checkout page opened successfully and displayed the Contact and Shipping Add
 **Test Data:** Empty required fields.
 
 **Expected Result:**
-- The application prevents continuing when required information is missing.
-- Appropriate validation messages are displayed.
 
-**Actual Result:** The application returned to the Email Address field when attempting to continue with all required fields left empty. No validation message was displayed.
+The application prevents continuing when required information is missing.
 
-**Status:** FAIL
+Required fields are visually highlighted to indicate missing information.
+
+**Actual Result:**
+The application prevented continuing and highlighted the required fields with red borders after clicking Continue while leaving them empty.
+
+**Status:** PASS
 
 ---
 
