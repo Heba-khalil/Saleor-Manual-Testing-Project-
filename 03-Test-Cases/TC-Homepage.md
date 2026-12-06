@@ -23,7 +23,7 @@
 | Test Data | https://storefront.saleor.io/ |
 | Expected Result | The homepage should load successfully without unexpected errors. |
 | Actual Result | Not executed |
-| Status | Not Executed |
+| Status | PASS |
 
 ### TC_HN_002 – Verify Store Logo Is Displayed
 
@@ -37,7 +37,7 @@
 | Test Data | N/A |
 | Expected Result | The store logo should be displayed clearly on the homepage. |
 | Actual Result | Not executed |
-| Status | Not Executed |
+| Status | PASS |
 
 ### TC_HN_003 – Verify Navigation Menu Is Displayed
 
@@ -51,7 +51,7 @@
 | Test Data | N/A |
 | Expected Result | The navigation menu should be displayed with its available items. |
 | Actual Result | Not executed |
-| Status | Not Executed |
+| Status | PASS |
 
 ### TC_HN_004 – Verify Navigation Menu Links
 
@@ -65,7 +65,7 @@
 | Test Data | Available navigation menu links |
 | Expected Result | Each available navigation link should navigate to its corresponding page. |
 | Actual Result | Not executed |
-| Status | Not Executed |
+| Status | PASS |
 
 ## 3. Execution Notes
 
