@@ -54,4 +54,14 @@
 
 ---
 
-n.
+### Test Evidence
+
+**TC_SC_001 – Add Product to Shopping Cart**
+
+**Screenshot 1: Shopping cart displaying the added product**
+
+![Shopping Cart - Added Product](../08-Test-Evidence/TC_SC_001_Add_Product_To_Cart.png)
+
+**Screenshot 2: Shopping cart icon showing the item count**
+
+![Cart Icon - Item Count](../08-Test-Evidence/TC_SC_001_Add_Product_To_Cart2.png)
