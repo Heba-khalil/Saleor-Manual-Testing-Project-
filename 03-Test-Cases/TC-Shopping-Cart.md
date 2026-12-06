@@ -54,6 +54,4 @@
 
 ---
 
-## Execution Notes
-
-These test cases are initially designed. Their steps and expected results must be validated against the actual application before execution.
+n.
