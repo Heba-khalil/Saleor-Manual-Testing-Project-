@@ -65,3 +65,11 @@
 **Screenshot 2: Shopping cart icon showing the item count**
 
 ![Cart Icon - Item Count](../08-Test-Evidence/TC_SC_001_Add_Product_To_Cart2.png)
+
+**TC_SC_002 – Update Product Quantity**
+
+![Updated Product Quantity](../08-Test-Evidence/TC_SC_002_Update_Product_Quantity.png)
+
+**TC_SC_003 – Remove Product from Shopping Cart**
+
+![Removed Product from Cart](../08-Test-Evidence/TC_SC_003_Remove_Product_From_Cart.png)
