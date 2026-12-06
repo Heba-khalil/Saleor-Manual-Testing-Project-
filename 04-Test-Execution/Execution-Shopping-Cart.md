@@ -19,10 +19,10 @@
 ## Execution Summary
 
 - **Total Test Cases:** 3
-- **Passed:** 1
+- **Passed:** 3
 - **Failed:** 0
 - **Blocked:** 0
-- **Not Executed:** 2
+- **Not Executed:** 0
 
 ## Notes
 - TC_SC_001 was executed successfully.
