@@ -27,17 +27,17 @@ The testing covered the following modules:
 | Homepage & Navigation | 4 | 4 | 0 | 0 | 0 |
 | Product Listing | 5 | 5 | 0 | 0 | 0 |
 | Product Details | 5 | 5 | 0 | 0 | 0 |
-| Shopping Cart | 3 | 1 | 0 | 0 | 2 |
+| Shopping Cart | 3 | 3 | 0 | 0 | 0 |
 | Search | 4 | 4 | 0 | 0 | 0 |
 | Checkout | 4 | 2 | 1 | 1 | 0 |
-| **Total** | **25** | **21** | **1** | **1** | **2** |
+| **Total** | **25** | **23** | **1** | **1** | **0** |
 
 ## 4. Test Execution Status
 
-- **Passed:** 21 test cases
+- **Passed:** 23 test cases
 - **Failed:** 1 test case
 - **Blocked:** 1 test case
-- **Not Executed:** 2 test cases
+- **Not Executed:** 0 test cases
 
 ## 5. Defect Summary
 
@@ -56,14 +56,4 @@ No confirmed application defects have been documented in the Bug Reports file ye
 - No real payment information was entered.
 - No purchase was completed.
 - Optional fields validation could not be fully verified.
-- Two Shopping Cart test cases remain not executed.
-
-## 7. Conclusion
-
-A total of 25 test cases were documented across six application modules.
-
-21 test cases passed, one failed, one was blocked, and two were not executed.
-
-The testing identified a Checkout validation observation that requires further investigation. Additional execution is also needed for the remaining Shopping Cart test cases.
-
-The project remains
+- The Checkout validation observation requires
