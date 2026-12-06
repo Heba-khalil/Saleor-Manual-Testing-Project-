@@ -1,0 +1,119 @@
+---
+
+## Featured Products Test Cases
+
+### TC_FP_001 – Verify Featured Products Section Is Displayed
+
+
+**Preconditions:**
+- The Saleor Storefront is accessible.
+- The homepage is loaded successfully.
+
+**Test Steps:**
+1. Open the homepage.
+2. Locate the Featured Products section.
+3. Observe the displayed products.
+
+**Test Data:** N/A
+
+**Expected Result:**
+- The Featured Products section is displayed.
+- Featured products are visible to the user.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+### TC_FP_002 – Verify Featured Product Details Are Displayed
+
+**Preconditions:**
+- The homepage is loaded.
+- Featured products are displayed.
+
+**Test Steps:**
+1. Locate the Featured Products section.
+2. Check the displayed product information.
+3. Observe the product names, images, and prices where available.
+
+**Test Data:** N/A
+
+**Expected Result:**
+- Product images and names are displayed clearly.
+- Prices are displayed where applicable.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+## Product Categories Test Cases
+
+### TC_CAT_001 – Verify By Category Section Is Displayed
+
+**Preconditions:**
+- The Saleor Storefront is accessible.
+- The homepage is loaded successfully.
+
+**Test Steps:**
+1. Open the homepage.
+2. Locate the By Category section.
+3. Observe the available categories.
+
+**Test Data:** N/A
+
+**Expected Result:**
+- The By Category section is displayed.
+- Available product categories are visible.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+### TC_CAT_002 – Verify Category Navigation
+
+**Preconditions:**
+- The homepage is loaded.
+- The By Category section is displayed.
+
+**Test Steps:**
+1. Locate the By Category section.
+2. Select a category.
+3. Observe the page that opens.
+
+**Test Data:** Any available category.
+
+**Expected Result:**
+- The selected category page opens successfully.
+- The page displays products belonging to the selected category.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
+
+---
+
+### TC_CAT_003 – Verify Products Belong to the Selected Category
+
+**Preconditions:**
+- A category has been selected.
+- The category page is loaded.
+
+**Test Steps:**
+1. Open a category page.
+2. Observe the displayed products.
+3. Check whether the displayed products belong to the selected category.
+
+**Test Data:** Any available category.
+
+**Expected Result:**
+- Products displayed belong to the selected category.
+- Products from unrelated categories are not displayed.
+
+**Actual Result:** Not executed
+
+**Status:** Not Executed
