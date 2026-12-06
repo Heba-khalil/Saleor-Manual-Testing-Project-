@@ -34,7 +34,7 @@
 | Test Steps | 1. Open the shopping cart. 2. Locate the added product. 3. Change the quantity to 2 using the available control. 4. Observe the quantity and cart total. |
 | Test Data | Product quantity: 2 |
 | Expected Result | The product quantity should be updated successfully, and the cart total should be recalculated correctly. |
-| Actual Result |  The product quantity was successfully increased from 1 to 2 in the shopping cart. |
+| Actual Result |   The product quantity was successfully increased from 1 to 2 in the shopping cart, and the cart total was recalculated correctly. |
 | Status | PASS |
 
 ---
