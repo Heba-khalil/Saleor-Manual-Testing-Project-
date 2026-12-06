@@ -24,7 +24,7 @@ TC_SC_001 – Add Product to Shopping Cart
  Actual Result : To be filled during test execution. 
 
  Status : Not Executed 
-
+---------------------------------------------------------------------------------------------------------
  TC_SC_002 – Update Product Quantity
 
  Field : Details 
@@ -44,7 +44,7 @@ TC_SC_001 – Add Product to Shopping Cart
  Actual Result : To be filled during test execution. 
 
  Status : Not Executed 
-
+-------------------------------------------------------------------------------------------------------------
 
  TC_SC_003 – Remove Product from Shopping Cart
 
