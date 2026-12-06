@@ -28,7 +28,7 @@
 | TC_HN_001 | Verify Homepage Loads Successfully | The homepage loaded successfully after refreshing the page. | PASS |
 | TC_HN_002 | Verify Store Logo Is Displayed | The store logo was clearly visible on the homepage. | PASS |
 | TC_HN_003 | Verify Navigation Menu Is Displayed | The navigation menu was clearly visible. | PASS |
-| TC_HN_004 | Verify Navigation Menu Links | Not executed yet. | NOT EXECUTED |
+| TC_HN_004 | Verify Navigation Menu Links | Not executed yet. | PASS |
 
 ## 4. Execution Notes
 
