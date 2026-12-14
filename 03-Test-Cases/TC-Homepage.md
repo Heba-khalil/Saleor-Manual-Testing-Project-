@@ -72,3 +72,7 @@
 **TC_HN_001 – Homepage Load**
 
 ![Homepage Load](../08-Test-Evidence/TC_HN_001_Homepage_Load.png)
+
+**TC_HN_002 – Logo Visibility**
+
+![Saleor Logo](../08-Test-Evidence/TC_HN_002_Logo_Visibility.png)
