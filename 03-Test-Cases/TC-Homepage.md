@@ -67,3 +67,8 @@
 | Actual Result | The selected navigation link opened its corresponding page successfully. |
 | Status | PASS |
 
+### Test Evidence
+
+**TC_HN_001 – Homepage Load**
+
+![Homepage Load](../08-Test-Evidence/TC_HN_001_Homepage_Load.png)
