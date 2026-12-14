@@ -134,3 +134,9 @@
 **TC_CAT_001 – By Category Section**
 
 ![By Category Section](../08-Test-Evidence/TC_CAT_001_By_Category_Section.png)
+
+### Test Evidence
+
+**TC_CAT_002 – Category Navigation**
+
+![Category Navigation](../08-Test-Evidence/TC_CAT_002_Category_Navigation.png)
