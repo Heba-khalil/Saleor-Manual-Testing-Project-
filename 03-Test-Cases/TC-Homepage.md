@@ -76,3 +76,7 @@
 **TC_HN_002 – Logo Visibility**
 
 ![Saleor Logo](../08-Test-Evidence/TC_HN_002_Logo_Visibility.png)
+
+**TC_HN_003 – Navigation Menu Visibility**
+
+![Navigation Menu](../08-Test-Evidence/TC_HN_003_Navigation_Menu.png)
