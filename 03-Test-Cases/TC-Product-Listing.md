@@ -122,3 +122,9 @@
 **TC_FP_001 – Featured Products Section**
 
 ![Featured Products Section](../08-Test-Evidence/TC_FP_001_Featured_Products_Section.png)
+
+### Test Evidence
+
+**TC_FP_002 – Featured Product Details**
+
+![Featured Product Details](../08-Test-Evidence/TC_FP_002_Featured_Product_Details.png)
