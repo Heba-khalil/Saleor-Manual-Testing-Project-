@@ -116,3 +116,9 @@
 **Actual Result:** All displayed products belonged to the selected T-shirts category.
 
 **Status:** PASS
+
+### Test Evidence
+
+**TC_FP_001 – Featured Products Section**
+
+![Featured Products Section](../08-Test-Evidence/TC_FP_001_Featured_Products_Section.png)
