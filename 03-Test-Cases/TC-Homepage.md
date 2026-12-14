@@ -80,3 +80,7 @@
 **TC_HN_003 – Navigation Menu Visibility**
 
 ![Navigation Menu](../08-Test-Evidence/TC_HN_003_Navigation_Menu.png)
+
+**TC_HN_004 – Navigation Link Functionality**
+
+![Navigation Link Functionality](../08-Test-Evidence/TC_HN_004_Navigation_Link_Functionality.png)
