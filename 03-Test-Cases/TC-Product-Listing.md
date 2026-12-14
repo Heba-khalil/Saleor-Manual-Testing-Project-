@@ -128,3 +128,9 @@
 **TC_FP_002 – Featured Product Details**
 
 ![Featured Product Details](../08-Test-Evidence/TC_FP_002_Featured_Product_Details.png)
+
+### Test Evidence
+
+**TC_CAT_001 – By Category Section**
+
+![By Category Section](../08-Test-Evidence/TC_CAT_001_By_Category_Section.png)
