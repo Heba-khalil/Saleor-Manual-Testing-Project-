@@ -140,3 +140,9 @@
 **TC_CAT_002 – Category Navigation**
 
 ![Category Navigation](../08-Test-Evidence/TC_CAT_002_Category_Navigation.png)
+
+### Test Evidence
+
+**TC_CAT_003 – Products Belong to Selected Category**
+
+![Products By Category](../08-Test-Evidence/TC_CAT_003_Products_By_Category.png)
