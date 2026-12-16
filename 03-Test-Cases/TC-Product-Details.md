@@ -126,3 +126,9 @@
 **TC_PD_003 – Product Name and Description Displayed**
 
 ![Product Name and Description](../08-Test-Evidence/TC_PD_003_Product_Name_And_Description.png)
+
+### Test Evidence
+
+**TC_PD_004 – Product Price Displayed**
+
+![Product Price](../08-Test-Evidence/TC_PD_004_Product_Price.png)
