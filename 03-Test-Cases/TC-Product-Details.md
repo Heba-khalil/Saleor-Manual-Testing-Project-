@@ -115,25 +115,24 @@
 
 ![Product Details Page](../08-Test-Evidence/TC_PD_001_Product_Details_Page.p.png)
 
-### Test Evidence
+
 
 **TC_PD_002 – Product Image Displayed**
 
 ![Product Image](../08-Test-Evidence/TC_PD_002_Product_Image.png)
 
-### Test Evidence
+
 
 **TC_PD_003 – Product Name and Description Displayed**
 
 ![Product Name and Description](../08-Test-Evidence/TC_PD_003_Product_Name_And_Description.png)
 
-### Test Evidence
+
 
 **TC_PD_004 – Product Price Displayed**
 
 ![Product Price](../08-Test-Evidence/TC_PD_004_Product_Price.png)
 
-### Test Evidence
 
 **TC_PD_005 – Product Variants Selection**
 
