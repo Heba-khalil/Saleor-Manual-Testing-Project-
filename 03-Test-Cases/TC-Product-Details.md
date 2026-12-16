@@ -108,3 +108,8 @@
 **Actual Result:** Available product variants were displayed and could be selected successfully.
 
 **Status:** PASS
+### Test Evidence
+
+**TC_PD_001 – Product Details Page Opens**
+
+![Product Details Page](../08-Test-Evidence/TC_PD_001_Product_Details_Page.png)
