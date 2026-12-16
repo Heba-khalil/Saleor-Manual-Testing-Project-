@@ -109,3 +109,9 @@ The application prevented submitting an empty search field and displayed the val
 **TC_SR_003 – Search for a Non-Existing Product**
 
 ![No Search Results](../08-Test-Evidence/TC_SR_003_No_Search_Results.png)
+
+### Test Evidence
+
+**TC_SR_004 – Empty Search Validation**
+
+![Empty Search Validation](../08-Test-Evidence/TC_SR_004_Empty_Search_Validation.png)
