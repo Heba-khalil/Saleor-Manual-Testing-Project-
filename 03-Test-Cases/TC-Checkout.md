@@ -113,7 +113,7 @@ The application prevented continuing and highlighted the required fields with re
 
 ![Shipping Required Fields](../08-Test-Evidence/TC_CO_003_Shipping_Required_Fields.png)
 
-### Test Evidence
+
 
 **TC_CO_004 – Optional Fields Can Be Left Empty**
 
