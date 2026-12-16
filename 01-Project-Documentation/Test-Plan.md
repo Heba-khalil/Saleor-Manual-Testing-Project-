@@ -16,7 +16,7 @@ The purpose of this plan is to define the testing scope, objectives, strategy, e
 
 ## 3. Scope of Testing
 
-The following modules are planned for testing, depending on their availability:
+The following modules were included in the testing scope:
 
 | Module | Testing Focus |
 |---|---|
