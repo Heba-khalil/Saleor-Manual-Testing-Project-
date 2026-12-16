@@ -113,4 +113,4 @@
 
 **TC_PD_001 – Product Details Page Opens**
 
-![Product Details Page](../08-Test-Evidence/TC_PD_001_Product_Details_Page.png)
+![Product Details Page](../08-Test-Evidence/TC_PD_001_Product_Details_Page.p.png)
