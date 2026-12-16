@@ -91,3 +91,9 @@ The application displayed a "No results" message:
 The application prevented submitting an empty search field and displayed the validation message: "Please fill out this field."
 
 **Status:** PASS
+
+### Test Evidence
+
+**TC_SR_001 – Search Functionality Available**
+
+![Search Field](../08-Test-Evidence/TC_SR_001_Search_Field.png)
