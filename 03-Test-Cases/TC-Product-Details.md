@@ -132,3 +132,9 @@
 **TC_PD_004 – Product Price Displayed**
 
 ![Product Price](../08-Test-Evidence/TC_PD_004_Product_Price.png)
+
+### Test Evidence
+
+**TC_PD_005 – Product Variants Selection**
+
+![Product Variants](../08-Test-Evidence/TC_PD_005_Product_Variants.png)
