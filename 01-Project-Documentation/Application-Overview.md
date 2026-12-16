@@ -36,7 +36,7 @@ The main objectives of this testing project are:
 
 ## 5. Testing Scope
 
-The project aims to cover the following modules, subject to feature availability in the application:
+The project covered the following application modules:
 
 - Homepage and Navigation
 - Product Listing
@@ -47,7 +47,7 @@ The project aims to cover the following modules, subject to feature availability
 
 ## 6. Testing Deliverables
 
-The project will include:
+The project includes the following deliverables:
 
 - Application Overview
 - Test Plan
@@ -65,6 +65,14 @@ The project will include:
 - Web Browser – Application exploration and manual testing.
 - Markdown – Writing and organizing testing documents.
 
+
 ## 8. Project Status
 
-This project is currently in progress. Testing activities will be performed module by module, and results will be documented based on actual application behavior.
+The project is currently in progress.
+
+A total of 25 test cases have been executed across six application modules:
+- 24 Passed
+- 0 Failed
+- 1 Blocked
+
+The blocked test case requires further verification.
