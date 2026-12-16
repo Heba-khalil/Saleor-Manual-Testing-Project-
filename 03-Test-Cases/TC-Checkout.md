@@ -105,3 +105,11 @@ The application prevented continuing and highlighted the required fields with re
 **TC_CO_002 – Contact and Shipping Address Fields Displayed**
 
 ![Checkout Fields](../08-Test-Evidence/TC_CO_002_Checkout_Fields.png)
+
+### Test Evidence
+
+**TC_CO_003 – Required Fields Validation**
+
+![Contact Required Fields](../08-Test-Evidence/TC_CO_003_Contact_Required_Fields.png)
+
+![Shipping Required Fields](../08-Test-Evidence/TC_CO_003_Shipping_Required_Fields.png)
