@@ -114,3 +114,9 @@
 **TC_PD_001 – Product Details Page Opens**
 
 ![Product Details Page](../08-Test-Evidence/TC_PD_001_Product_Details_Page.p.png)
+
+### Test Evidence
+
+**TC_PD_002 – Product Image Displayed**
+
+![Product Image](../08-Test-Evidence/TC_PD_002_Product_Image.png)
