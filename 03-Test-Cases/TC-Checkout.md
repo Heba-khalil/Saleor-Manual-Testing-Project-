@@ -93,3 +93,9 @@ The application prevented continuing and highlighted the required fields with re
 **Actual Result:** The optional fields (Company, Apartment/Suite, and Phone) were displayed without red borders. The optional fields validation could not be fully verified because the required Email Address field was left empty.
 
 **Status:** BLOCKED
+
+### Test Evidence
+
+**TC_CO_001 – Checkout Page Opens Successfully**
+
+![Checkout Page](../08-Test-Evidence/TC_CO_001_Checkout_Page.png)
