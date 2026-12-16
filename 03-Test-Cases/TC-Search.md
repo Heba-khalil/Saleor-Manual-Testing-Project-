@@ -97,3 +97,9 @@ The application prevented submitting an empty search field and displayed the val
 **TC_SR_001 – Search Functionality Available**
 
 ![Search Field](../08-Test-Evidence/TC_SR_001_Search_Field.png)
+
+### Test Evidence
+
+**TC_SR_002 – Search for an Existing Product**
+
+![Search Results](../08-Test-Evidence/TC_SR_002_Search_Results.png)
