@@ -99,3 +99,9 @@ The application prevented continuing and highlighted the required fields with re
 **TC_CO_001 – Checkout Page Opens Successfully**
 
 ![Checkout Page](../08-Test-Evidence/TC_CO_001_Checkout_Page.png)
+
+### Test Evidence
+
+**TC_CO_002 – Contact and Shipping Address Fields Displayed**
+
+![Checkout Fields](../08-Test-Evidence/TC_CO_002_Checkout_Fields.png)
